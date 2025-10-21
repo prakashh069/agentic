@@ -81,7 +81,7 @@ The system implements a sophisticated feedback loop:
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/vivalchemy/agentic-learner.git
+git clone https://github.com/prakashh069/agentic-learner.git
 cd agentic-learner 
 ```
 
@@ -113,6 +113,12 @@ The application will open in your default browser at `http://localhost:8501`
 
 This project is open source and available under the [MIT License](LICENSE).
 
+## 👨‍💻 Author
+
+**Prakash** - *Creator & Developer*
+
+Built with passion for revolutionizing education through AI-powered learning systems.
+
 ## 🙏 Acknowledgments
 
 - Built with [Streamlit](https://streamlit.io/)
@@ -122,3 +128,5 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 ⭐ If you find this project helpful, please consider giving it a star!
+
+**Contact**: Feel free to reach out for questions, suggestions, or collaboration opportunities!

@@ -8,9 +8,8 @@
 === *An Adaptive Educational System Using Specialized AI Agents*
 
 === Members
-- 9914 Vivian Ludrick
-- 9899 Cyrus Gomes
-- Github Repository - https://github.com/vivalchemy/agentic-learner
+- 9947 Prakash Biswas 
+- Github Repository - https://github.com/prakashh069/agentic-learner
 
 == Abstract
 This system implements a multi-agent architecture for personalized
